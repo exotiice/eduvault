@@ -1,7 +1,7 @@
 {
  "v": 1,
  "baseline": true,
- "checked": "2026-12-23T09:58:12Z",
+ "checked": "2026-12-23T18:58:57Z",
  "docs": [
   {
    "t": "📥 Emplois TP",
@@ -542,6 +542,12 @@
  ],
  "news": [
   {
+   "t": "Prise de rendez-vous - CARTE MINHAT...",
+   "u": "https://eniad.ump.ma/fr/notes/prise-de-rendez-vous-carte-minhaty",
+   "page": "https://eniad.ump.ma/fr/notes",
+   "first": "2026-12-23T18:58:57Z"
+  },
+  {
    "t": "Couverture médicale – Assurance Mal...",
    "u": "https://eniad.ump.ma/fr/notes/couverture-medicale-assurance-maladie-obligatoire-amo-etudiant",
    "page": "https://eniad.ump.ma/fr/notes",
@@ -844,7 +850,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "EPSI1": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -1201,7 +1207,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "GI1": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -1364,7 +1370,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "IRSI1": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -1516,7 +1522,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "SID1": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -1679,7 +1685,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "IA2": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2069,7 +2075,7 @@
     }
    ],
    "changed": "2026-11-01T19:39:39Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "ROC2": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2232,7 +2238,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "IA3": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2545,7 +2551,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "ROC3": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2697,7 +2703,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "checked": "2026-12-23T18:58:57Z"
   },
   "INCONNU": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2848,8 +2854,8 @@
      "w": "all"
     }
    ],
-   "changed": "2026-12-23T09:58:12Z",
-   "checked": "2026-12-23T09:58:12Z"
+   "changed": "2026-12-23T18:58:57Z",
+   "checked": "2026-12-23T18:58:57Z"
   }
  },
  "pages": [
