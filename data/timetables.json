@@ -1,7 +1,7 @@
 {
  "v": 1,
  "baseline": true,
- "checked": "2026-12-25T18:42:52Z",
+ "checked": "2026-12-26T01:10:30Z",
  "docs": [
   {
    "t": "📥 Emplois TP",
@@ -850,7 +850,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "EPSI1": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -1207,7 +1207,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "GI1": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -1370,7 +1370,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "IRSI1": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -1522,7 +1522,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "SID1": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -1685,7 +1685,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "IA2": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2075,7 +2075,7 @@
     }
    ],
    "changed": "2026-11-01T19:39:39Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "ROC2": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2238,7 +2238,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "IA3": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2551,7 +2551,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "ROC3": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2703,7 +2703,7 @@
     }
    ],
    "changed": "2026-10-23T17:06:43Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "checked": "2026-12-26T01:10:30Z"
   },
   "INCONNU": {
    "sem": "Année Universitaire 2026-2027 - Session Automne",
@@ -2854,8 +2854,8 @@
      "w": "all"
     }
    ],
-   "changed": "2026-12-25T18:42:52Z",
-   "checked": "2026-12-25T18:42:52Z"
+   "changed": "2026-12-26T01:10:30Z",
+   "checked": "2026-12-26T01:10:30Z"
   }
  },
  "pages": [
